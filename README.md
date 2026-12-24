@@ -1,14 +1,17 @@
 # FunX website
 
-The page that introduces FunX and gives people the app. Plain files: nothing to install or build, any static
-host can serve this folder as it is.
+The page that introduces FunX and gives people the app. React + Vite; the build is plain static files.
 
-## Look at it and test it
+## Run and build
 
 ```sh
-python3 -m http.server     # then open http://localhost:8000
-node --test                # checks how the newest release is read
+npm ci            # install the exact versions in package-lock.json
+npm run dev       # local preview while editing
+npm test          # checks how the newest release is read
+npm run build     # writes the site to dist/
 ```
+
+Any static host can serve `dist/`. Vercel recognises Vite by itself, with nothing to set up.
 
 ## Publish a new version of the app
 
@@ -21,7 +24,7 @@ node --test                # checks how the newest release is read
    gh release create v1.0.1 ../FunX/build/FunX-1.0.1.apk --title "FunX 1.0.1" --notes "What is new"
    ```
 
-The download buttons find the newest release by themselves (`download.js`). The page needs no change.
+The download buttons find the newest release by themselves (`src/download.js`). The page needs no change.
 Everybody in a room needs a version that fits the others, so say in the notes when all must update.
 
 The names in the pictures are made up.
@@ -30,4 +33,4 @@ The names in the pictures are made up.
 
 © 2026 FunX. All rights reserved. This repository is public so that people can download the app. No licence is
 given to copy or reuse the code, logo or pictures. The fonts are Lilita One and Baloo 2, under the SIL Open Font
-License (`fonts/`).
+License (`src/fonts/`).
