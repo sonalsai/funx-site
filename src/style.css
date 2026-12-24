@@ -2,7 +2,7 @@
 @font-face { font-family: Baloo; src: url(fonts/baloo2-latin.ttf); font-weight: 400 800; font-display: swap; }
 
 :root {
-  --ink: #1b1930; --yellow: #ffc93c; --sky: #7fd4ea; --green: #7bdc8b;
+  --ink: #1b1930; --yellow: #ffc93c; --sky: #7fd4ea; --green: #7bdc8b; --pink: #ff9ec4;
   --red: #d9341f; --blue: #1d63d8; --night: #2a2566;
   --line: 3px solid var(--ink);
 }
@@ -26,6 +26,7 @@ section { border-top: 4px solid var(--ink); padding-block: clamp(2.75rem, 7vw, 4
 .sky { background: var(--sky); }
 .night { background: var(--night); color: #fff; }
 .green { background: var(--green); }
+.pink { background: var(--pink); }
 .yellow { background: var(--yellow); }
 .white { background: #fff; }
 .small { font-size: 1rem; font-weight: 700; }
