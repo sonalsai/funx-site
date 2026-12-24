@@ -8,7 +8,7 @@
 }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; }
-body { font: 500 1.19rem/1.4 Baloo, sans-serif; font-size-adjust: from-font; color: var(--ink); background: var(--yellow); }
+body { font: 500 1.19rem/1.4 Baloo, sans-serif; color: var(--ink); background: var(--yellow); }
 h1, h2, h3, .brand, .button { font-family: Lilita, sans-serif; font-weight: 400; line-height: 1.05; }
 h1, h2, h3 { text-wrap: balance; }
 h1 { font-size: clamp(2.6rem, 1rem + 4.6vw, 4.75rem); }
@@ -102,7 +102,7 @@ footer { border-top: 4px solid var(--ink); background: var(--ink); color: #fff; 
   .faces img { width: 64px; }
 }
 @media (max-width: 350px) {
-  .button { font-size: 1.35rem; }
+  .button { font-size: 1.3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
