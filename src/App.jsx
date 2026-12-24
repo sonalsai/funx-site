@@ -5,6 +5,9 @@ import chat from './pics/mafia-chat.webp';
 import votes from './pics/mafia-votes.webp';
 import turn from './pics/whoami-turn.webp';
 import names from './pics/whoami-names.webp';
+import card from './pics/spy-card.webp';
+import clue from './pics/spy-clue.webp';
+import caught from './pics/spy-end.webp';
 
 const faces = import.meta.glob('./pics/face*.webp', { eager: true, import: 'default' });
 const Face = ({ n, size = 240, ...rest }) => (
@@ -104,6 +107,25 @@ export default function App() {
           </div>
         </section>
 
+        <section className="pink">
+          <div className="wrap game">
+            <div>
+              <h2>Spy</h2>
+              <p className="players">3 to 12 players</p>
+              <p>
+                Everybody gets the same secret word, except the spy. Say one word about it each, then vote: who is
+                making it up?
+              </p>
+              <p>Only one phone? Play on that one and pass it around.</p>
+            </div>
+            <div className="shots">
+              <Phone src={card} loading="lazy" alt="The card of the spy: you only know the topic, sea animals" />
+              <Phone src={clue} loading="lazy" alt="Meera's turn: the word is wet" />
+              <Phone src={caught} loading="lazy" alt="The end: Meera was the spy, and the word was Dolphin" />
+            </div>
+          </div>
+        </section>
+
         <section className="yellow">
           <div className="wrap missing">
             <div className="faces">
@@ -112,8 +134,8 @@ export default function App() {
             <div>
               <h2>Friends missing?</h2>
               <p>
-                Add computer players: easy, medium or hard. They lie, guess and vote like the rest of you. You can
-                even play alone.
+                Add computer players. They lie, guess and vote like the rest of you. In Mafia and Who Am I you
+                choose how good they are. You can even play alone.
               </p>
             </div>
           </div>
@@ -123,7 +145,7 @@ export default function App() {
           <div className="wrap get">
             <div>
               <h2>Get FunX</h2>
-              <p>Everybody who plays needs it on their own phone.</p>
+              <p>Everybody who plays needs it on their own phone. Only Spy can also be played on one.</p>
               {download}
               <p className="small">{about}</p>
             </div>
