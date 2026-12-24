@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#ffc93c">
+  <title>FunX: party games for friends in one room, no internet needed</title>
+  <meta name="description" content="Play Mafia and Who Am I with friends sitting together. One Android phone makes the room, the others join over its hotspot. Free, no ads, no account.">
+  <meta property="og:title" content="FunX: party games for friends in one room">
+  <meta property="og:description" content="Mafia and Who Am I over one phone's hotspot. No internet needed to play. Free, no ads, no account.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="preload" href="fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/baloo2-latin.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="download.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="wrap top">
+    <a class="brand" href="./"><img src="ghost.svg" alt="" width="46" height="46"> FunX</a>
+    <nav aria-label="On this page">
+      <a href="#how">How it works</a>
+      <a href="#games">Games</a>
+      <a href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1 id="main" tabindex="-1">Party games for friends in one room</h1>
+        <p class="lede">One phone makes the room, the others join over its hotspot. No internet needed to play.</p>
+        <p><a class="button download" href="https://github.com/sonalsai/FunX-site/releases/latest">Download for Android</a></p>
+        <p class="small"><span class="version">Newest version</span>, Android 7 or newer<br>Free. No ads, no account.</p>
+      </div>
+      <div class="ring">
+        <img class="phone" src="pics/mafia-meeting.webp" width="420" height="933" fetchpriority="high" alt="Six friends vote in a game of Mafia in FunX">
+        <img class="face" src="pics/face0.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face1.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face2.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face3.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face4.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face6.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face8.webp" width="240" height="240" alt="">
+        <img class="face" src="pics/face11.webp" width="240" height="240" alt="">
+      </div>
+    </div>
+
+    <section id="how" class="sky">
+      <div class="wrap">
+        <h2>Ready in a minute</h2>
+        <ol class="steps">
+          <li class="card"><h3>Turn on a hotspot</h3><p>One of you shares a hotspot, or you all use the same Wi-Fi.</p></li>
+          <li class="card"><h3>Make a room</h3><p>That phone picks a game and taps Create room.</p></li>
+          <li class="card"><h3>Everybody joins</h3><p>The others see the room and tap it. No codes to type.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="games" class="night">
+      <div class="wrap game">
+        <div>
+          <h2>Mafia</h2>
+          <p class="players">4 to 12 players</p>
+          <p>Somebody in the room is lying. At night the Mafia picks a player. By day you meet, talk, accuse and vote.</p>
+          <p>The phone deals the roles and runs the night, so nobody has to sit out.</p>
+        </div>
+        <div class="shots">
+          <img class="phone" src="pics/mafia-meeting.webp" width="420" height="933" loading="lazy" alt="The meeting: tap a player to vote for them">
+          <img class="phone" src="pics/mafia-chat.webp" width="420" height="933" loading="lazy" alt="The chat: Meera says that Zoe is Mafia">
+          <img class="phone" src="pics/mafia-votes.webp" width="420" height="933" loading="lazy" alt="The votes: Zoe is out, and was the Mafia">
+        </div>
+      </div>
+    </section>
+
+    <section class="green">
+      <div class="wrap game flip">
+        <div>
+          <h2>Who Am I</h2>
+          <p class="players">3 to 12 players</p>
+          <p>Your friends give you a name, and everybody can see it but you. Ask yes or no questions until you know who you are.</p>
+          <p>Pick a famous name, or write your own and add a photo.</p>
+        </div>
+        <div class="shots">
+          <img class="phone" src="pics/whoami-turn.webp" width="420" height="933" loading="lazy" alt="Your turn: ask one yes or no question">
+          <img class="phone" src="pics/whoami-names.webp" width="420" height="933" loading="lazy" alt="Everybody's name is shown, except your own">
+        </div>
+      </div>
+    </section>
+
+    <section class="yellow">
+      <div class="wrap missing">
+        <div class="faces">
+          <img src="pics/face2.webp" width="88" height="88" loading="lazy" alt="">
+          <img src="pics/face5.webp" width="88" height="88" loading="lazy" alt="">
+          <img src="pics/face8.webp" width="88" height="88" loading="lazy" alt="">
+        </div>
+        <div>
+          <h2>Friends missing?</h2>
+          <p>Add computer players: easy, medium or hard. They lie, guess and vote like the rest of you. You can even play alone.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="white">
+      <div class="wrap get">
+        <div>
+          <h2>Get FunX</h2>
+          <p>Everybody who plays needs it on their own phone.</p>
+          <p><a class="button download" href="https://github.com/sonalsai/FunX-site/releases/latest">Download for Android</a></p>
+          <p class="small"><span class="version">Newest version</span><br><a href="https://github.com/sonalsai/FunX-site/releases">All versions and checksums</a></p>
+        </div>
+        <div class="card">
+          <h3>How to install</h3>
+          <ol>
+            <li>Download the file on your phone and open it.</li>
+            <li>If Android asks, allow your browser to install apps.</li>
+            <li>Tap Install. If Play Protect warns you, tap More details, then Install anyway. FunX is not in the Play Store.</li>
+          </ol>
+          <p><strong>Friends without internet?</strong> Send them the file with Quick Share.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sky">
+      <div class="wrap">
+        <h2>What happens in the room stays in the room</h2>
+        <p>Names, messages and photos go only to the phones in your room. FunX has no server, no account, no ads and no tracking.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 FunX. There is no iPhone version yet.</div>
+  </footer>
+</body>
+</html>
