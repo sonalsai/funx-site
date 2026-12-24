@@ -1,5 +1,4 @@
-import { useEffect, useState } from 'react';
-import { fetchNewest, releases } from './download.js';
+import { useEffect } from 'react';
 import ghost from './pics/ghost.svg';
 import meeting from './pics/mafia-meeting.webp';
 import chat from './pics/mafia-chat.webp';
@@ -19,19 +18,14 @@ const steps = [
   ['Everybody joins', 'The others see the room and tap it. No codes to type.'],
 ];
 
+const about = `Version ${APP.version}, ${APP.mb} MB`; // APP: see vite.config.js
+const download = <p><a className="button" href={APP.file} download>Download for Android</a></p>;
+
 export default function App() {
-  // Until GitHub answers, or if it doesn't, the buttons open its page for the newest version.
-  const [app, setApp] = useState({ url: `${releases}/latest`, about: 'Newest version' });
-  useEffect(() => {
-    const ctrl = new AbortController();
-    fetchNewest(ctrl.signal).then((found) => found && setApp(found)).catch(() => {});
-    return () => ctrl.abort();
-  }, []);
   // The browser looks for the #part of a link before React has drawn it.
   useEffect(() => {
     document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
   }, []);
-  const download = <p><a className="button" href={app.url}>Download for Android</a></p>;
 
   return (
     <>
@@ -54,7 +48,7 @@ export default function App() {
               One phone makes the room, the others join over its hotspot. No internet needed to play.
             </p>
             {download}
-            <p className="small">{app.about}, Android 7 or newer<br />Free. No ads, no account.</p>
+            <p className="small">{about}, Android 7 or newer<br />Free. No ads, no account.</p>
           </div>
           <div className="ring">
             <Phone src={meeting} fetchPriority="high" alt="Six friends vote in a game of Mafia in FunX" />
@@ -131,7 +125,7 @@ export default function App() {
               <h2>Get FunX</h2>
               <p>Everybody who plays needs it on their own phone.</p>
               {download}
-              <p className="small">{app.about}<br /><a href={releases}>All versions and checksums</a></p>
+              <p className="small">{about}</p>
             </div>
             <div className="card">
               <h3>How to install</h3>
